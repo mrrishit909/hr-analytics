@@ -1,0 +1,680 @@
+{
+ "pulled": "2026-10-04",
+ "files": {
+  "employment_201512_3.parquet": {
+   "url": "https://data.opm.gov/api/v1/files/employment/2015/12/3/download",
+   "bytes": 63587885,
+   "sha256": "040c36b5f4837c172eef63eeaab23a92669644b717eb24ea6d5cf71b7a9b4783"
+  },
+  "employment_201612_3.parquet": {
+   "url": "https://data.opm.gov/api/v1/files/employment/2016/12/3/download",
+   "bytes": 67394484,
+   "sha256": "e204f6eaf99d4879c12c1116e30ea6bcaeea22238f17cbe7cc9f4622835456f8"
+  },
+  "employment_201712_3.parquet": {
+   "url": "https://data.opm.gov/api/v1/files/employment/2017/12/3/download",
+   "bytes": 67947742,
+   "sha256": "7971eb4ed41d48c954898f8e023630c66a6071e961b9118178912c86bd05c30c"
+  },
+  "employment_201812_3.parquet": {
+   "url": "https://data.opm.gov/api/v1/files/employment/2018/12/3/download",
+   "bytes": 68873809,
+   "sha256": "e4cb2eef3da93f5c362c235006017a91aaed70fa7a15d11c76d1a2e100d595f4"
+  },
+  "employment_201912_3.parquet": {
+   "url": "https://data.opm.gov/api/v1/files/employment/2019/12/3/download",
+   "bytes": 69700336,
+   "sha256": "311c10540f17e9c6891f64b995122fee543e6a274c842c5c62f4ea734fd9f393"
+  },
+  "employment_202012_3.parquet": {
+   "url": "https://data.opm.gov/api/v1/files/employment/2020/12/3/download",
+   "bytes": 70193779,
+   "sha256": "ba5493418d5327eea99ebf082fd86567fd1864238778a9f18b86bfedab86d921"
+  },
+  "employment_202112_3.parquet": {
+   "url": "https://data.opm.gov/api/v1/files/employment/2021/12/3/download",
+   "bytes": 71432861,
+   "sha256": "eec2f3da77cfe39aa06d81b3afcf3d25fd33b38393b11820ed8ac0045b88f6c7"
+  },
+  "employment_202212_3.parquet": {
+   "url": "https://data.opm.gov/api/v1/files/employment/2022/12/3/download",
+   "bytes": 71837585,
+   "sha256": "7b0e77336c87cbc110c679ccc83ce6211b424848252e5aeabb1345964101342d"
+  },
+  "employment_202312_3.parquet": {
+   "url": "https://data.opm.gov/api/v1/files/employment/2023/12/3/download",
+   "bytes": 73204525,
+   "sha256": "972558e438dde595bd12be8b37fde743e18b704af88dd741c08d410557081e4f"
+  },
+  "employment_202412_3.parquet": {
+   "url": "https://data.opm.gov/api/v1/files/employment/2024/12/3/download",
+   "bytes": 74591730,
+   "sha256": "6c90a46b52d3b7377bfe75f67c9eadb0d93885a5efc6f12aa21d8ea2dedc0f12"
+  },
+  "employment_202512_3.parquet": {
+   "url": "https://data.opm.gov/api/v1/files/employment/2025/12/3/download",
+   "bytes": 67028152,
+   "sha256": "d66d521b62e066aa15ba23bf8366f3ff3be490bb8d4d0e1ec00f45d1edbc5384"
+  },
+  "fevs_2021.zip": {
+   "url": "https://www.opm.gov/media/os4dqz0g/2021_opm_fevs_prdf_revised.zip",
+   "bytes": 12149587,
+   "sha256": "03c62045cd39133d4336fadda6e100544bcb253ee0481e85453267c424dd8060"
+  },
+  "fevs_2022.zip": {
+   "url": "https://www.opm.gov/media/wiohpimz/2022_opm_fevs_prdf_revised.zip",
+   "bytes": 24174084,
+   "sha256": "b27a5049582fd3efd4360361a3988e10fc6174912f5e009dd52d34b18b485bbf"
+  },
+  "fevs_2023.zip": {
+   "url": "https://www.opm.gov/media/knpbcml4/2023_opm_fevs_prdf_revised.zip",
+   "bytes": 24386857,
+   "sha256": "77e7378cb2941c5a75fe84135b32ccbcccb82d62794d1554ed87e141da6d88af"
+  },
+  "fevs_2024.zip": {
+   "url": "https://www.opm.gov/media/xywc4uyy/2024_opm_fevs_prdf_revised.zip",
+   "bytes": 4014051,
+   "sha256": "7639532d0c9a51e0d7436ff293d45cadf9234f63019ec19c47fae477226b8018"
+  },
+  "separations_201601_3.parquet": {
+   "url": "https://data.opm.gov/api/v1/files/separations/2016/01/3/download",
+   "bytes": 857632,
+   "sha256": "b08d8f8278514d0fbb38095c5e9c3ce2fed94b48aa7723f524aad9e3727e9264"
+  },
+  "separations_201602_3.parquet": {
+   "url": "https://data.opm.gov/api/v1/files/separations/2016/02/3/download",
+   "bytes": 590350,
+   "sha256": "4154bfa77e6d56a9d540d9c8c0a8aeee110a6d2e8ae686755de2aab45d055863"
+  },
+  "separations_201603_3.parquet": {
+   "url": "https://data.opm.gov/api/v1/files/separations/2016/03/3/download",
+   "bytes": 656900,
+   "sha256": "5893e6132669371ff4cdd67d7fe2fbeb55e762222409b69ce08ebb29d51412b5"
+  },
+  "separations_201604_3.parquet": {
+   "url": "https://data.opm.gov/api/v1/files/separations/2016/04/3/download",
+   "bytes": 815270,
+   "sha256": "34e68bee9c3c0ed4e2516a8b2c417da50bf6f364dca732abe80950d058bd2873"
+  },
+  "separations_201605_3.parquet": {
+   "url": "https://data.opm.gov/api/v1/files/separations/2016/05/3/download",
+   "bytes": 616298,
+   "sha256": "53c78cee2069a782b50631e00985ed2d1a23400b7dbf382dd27771268b4b8f13"
+  },
+  "separations_201606_3.parquet": {
+   "url": "https://data.opm.gov/api/v1/files/separations/2016/06/3/download",
+   "bytes": 705783,
+   "sha256": "aa86ea3498135f8cde7788152b1d6274a0cbbda269539631d610bbe5d148c509"
+  },
+  "separations_201607_3.parquet": {
+   "url": "https://data.opm.gov/api/v1/files/separations/2016/07/3/download",
+   "bytes": 814868,
+   "sha256": "d761051ab0afb8a6c0615ab839e2c7c9f24e605fb667edec6845ea34949d47cf"
+  },
+  "separations_201608_3.parquet": {
+   "url": "https://data.opm.gov/api/v1/files/separations/2016/08/3/download",
+   "bytes": 812750,
+   "sha256": "91977290016a4e2aaa46c497ca111cb8123708018b738de585384c7712d49865"
+  },
+  "separations_201609_3.parquet": {
+   "url": "https://data.opm.gov/api/v1/files/separations/2016/09/3/download",
+   "bytes": 1063636,
+   "sha256": "047a594129b2728fd8c8a5dafa12af9596f8da2719a646605e94e444e99f9fff"
+  },
+  "separations_201610_3.parquet": {
+   "url": "https://data.opm.gov/api/v1/files/separations/2016/10/3/download",
+   "bytes": 1004809,
+   "sha256": "f070afc10b6c18e4838c0556388e0c122c1f7fd710cc81d0830136eb5954e3f5"
+  },
+  "separations_201611_3.parquet": {
+   "url": "https://data.opm.gov/api/v1/files/separations/2016/11/3/download",
+   "bytes": 649752,
+   "sha256": "2443e072ce0182f8e2b7f41c37ab84f3586272d049c6ee3d39f8c2f4c089d19f"
+  },
+  "separations_201612_3.parquet": {
+   "url": "https://data.opm.gov/api/v1/files/separations/2016/12/3/download",
+   "bytes": 848284,
+   "sha256": "80d38b981184209850a7e359577cd3230f880a12060cfed161dcd6d4f5dbe283"
+  },
+  "separations_201701_3.parquet": {
+   "url": "https://data.opm.gov/api/v1/files/separations/2017/01/3/download",
+   "bytes": 925698,
+   "sha256": "7456d2756db27a442b6f6d711feb3fb1dc3169942b915764b478f0330e75f17c"
+  },
+  "separations_201702_3.parquet": {
+   "url": "https://data.opm.gov/api/v1/files/separations/2017/02/3/download",
+   "bytes": 521311,
+   "sha256": "090f5464d94fea5fd0259bfdd69f5c72933a936e09f0d643c591b11c0776208c"
+  },
+  "separations_201703_3.parquet": {
+   "url": "https://data.opm.gov/api/v1/files/separations/2017/03/3/download",
+   "bytes": 579310,
+   "sha256": "7e7423ef7b16411e6018a2969a04da77052e7470f10e8c6f8ebb00fe9c760dbf"
+  },
+  "separations_201704_3.parquet": {
+   "url": "https://data.opm.gov/api/v1/files/separations/2017/04/3/download",
+   "bytes": 645583,
+   "sha256": "f5b20fce9d1f14bb100a124f2b51a2e01f086de47ddaedb5894b9c69b2135c28"
+  },
+  "separations_201705_3.parquet": {
+   "url": "https://data.opm.gov/api/v1/files/separations/2017/05/3/download",
+   "bytes": 637873,
+   "sha256": "0fe3548ccec7c33c3ddcd998296acf327bde473f18c1628ee7f3758187333af4"
+  },
+  "separations_201706_3.parquet": {
+   "url": "https://data.opm.gov/api/v1/files/separations/2017/06/3/download",
+   "bytes": 767021,
+   "sha256": "f8a1981df21a7e8716fc1caabbc53201bd09d31416f2a9d54d25f1cae087a71a"
+  },
+  "separations_201707_3.parquet": {
+   "url": "https://data.opm.gov/api/v1/files/separations/2017/07/3/download",
+   "bytes": 679699,
+   "sha256": "0a7bb294135c338fa080636da266292be9ca365bd51b3f49a6ba05d47b84c002"
+  },
+  "separations_201708_3.parquet": {
+   "url": "https://data.opm.gov/api/v1/files/separations/2017/08/3/download",
+   "bytes": 840654,
+   "sha256": "c7608cd92351688d17a8163abefcb3d3defde238c0cf66518f49b34789c349b6"
+  },
+  "separations_201709_3.parquet": {
+   "url": "https://data.opm.gov/api/v1/files/separations/2017/09/3/download",
+   "bytes": 1095501,
+   "sha256": "8451d07c3a17398d2db9ebb879a2038cef9ce493ca423dae7446c1b3c4f9dd8c"
+  },
+  "separations_201710_3.parquet": {
+   "url": "https://data.opm.gov/api/v1/files/separations/2017/10/3/download",
+   "bytes": 806843,
+   "sha256": "1752f85f6d1474362f81001355e0ed13a6a525335d81ee70e2af9d42daef0fa1"
+  },
+  "separations_201711_3.parquet": {
+   "url": "https://data.opm.gov/api/v1/files/separations/2017/11/3/download",
+   "bytes": 677387,
+   "sha256": "ad64598578db37a590a027861562399ee856f7ed226711a25d1c8cf7032146d3"
+  },
+  "separations_201712_3.parquet": {
+   "url": "https://data.opm.gov/api/v1/files/separations/2017/12/3/download",
+   "bytes": 908512,
+   "sha256": "c062c3f0e67d3faf74c2d27a3eb9dfe288f5e971c46e031a13af3b16bb15e3d0"
+  },
+  "separations_201801_3.parquet": {
+   "url": "https://data.opm.gov/api/v1/files/separations/2018/01/3/download",
+   "bytes": 774825,
+   "sha256": "d8600a32504edd978865874da34106f7f31c3be8709464463656a0ba02144b00"
+  },
+  "separations_201802_3.parquet": {
+   "url": "https://data.opm.gov/api/v1/files/separations/2018/02/3/download",
+   "bytes": 562017,
+   "sha256": "bd3ef71d5a9cd0127936fa65819581766ca20fa99f5207cb540a1e310af67d4b"
+  },
+  "separations_201803_3.parquet": {
+   "url": "https://data.opm.gov/api/v1/files/separations/2018/03/3/download",
+   "bytes": 830447,
+   "sha256": "217e70c4151b2269db3b252d9777154c354256650188c2fbb24bbe249e2053ab"
+  },
+  "separations_201804_3.parquet": {
+   "url": "https://data.opm.gov/api/v1/files/separations/2018/04/3/download",
+   "bytes": 652321,
+   "sha256": "7ed9e2df33e7b14c9887072af43e0d0c5b4708ab23225f900c4c7e400bdd2831"
+  },
+  "separations_201805_3.parquet": {
+   "url": "https://data.opm.gov/api/v1/files/separations/2018/05/3/download",
+   "bytes": 695368,
+   "sha256": "53c17df00e1639f52babf771efae96086ba231916b0eed900474da83ff876eac"
+  },
+  "separations_201806_3.parquet": {
+   "url": "https://data.opm.gov/api/v1/files/separations/2018/06/3/download",
+   "bytes": 811784,
+   "sha256": "3241bb551cc71c29ed04ab4ee37b4f8bc5b0ea3d7184a955f0aae9cb3804f264"
+  },
+  "separations_201807_3.parquet": {
+   "url": "https://data.opm.gov/api/v1/files/separations/2018/07/3/download",
+   "bytes": 741410,
+   "sha256": "52c4ea9890a486577cdaa34934814c9bb2bfc3ca3d3d48081ab25ac12cf2ffa9"
+  },
+  "separations_201808_3.parquet": {
+   "url": "https://data.opm.gov/api/v1/files/separations/2018/08/3/download",
+   "bytes": 903693,
+   "sha256": "9521a00517a33cc00f7ca8ad8ddaa5d17401e402fbc867ff0088c59d9029bc0a"
+  },
+  "separations_201809_3.parquet": {
+   "url": "https://data.opm.gov/api/v1/files/separations/2018/09/3/download",
+   "bytes": 1012580,
+   "sha256": "57f070117eb7cccf7985c3fce6ea9787d6c8e2cc5055897f91ae55c673c03856"
+  },
+  "separations_201810_3.parquet": {
+   "url": "https://data.opm.gov/api/v1/files/separations/2018/10/3/download",
+   "bytes": 815411,
+   "sha256": "22174bdecc21c9dc77802106f7c2b68f4d42ece0763be068778bf9511f5f9863"
+  },
+  "separations_201811_3.parquet": {
+   "url": "https://data.opm.gov/api/v1/files/separations/2018/11/3/download",
+   "bytes": 688491,
+   "sha256": "f7cd3cb8baa562cb9e888818ef8f97742cfcd505462e89d20c535a8d91533e6d"
+  },
+  "separations_201812_3.parquet": {
+   "url": "https://data.opm.gov/api/v1/files/separations/2018/12/3/download",
+   "bytes": 834906,
+   "sha256": "6599e984c5922558a2a578ff31dc2ed4f913674895e152c78c4e5efe50c72dd2"
+  },
+  "separations_201901_3.parquet": {
+   "url": "https://data.opm.gov/api/v1/files/separations/2019/01/3/download",
+   "bytes": 716689,
+   "sha256": "0a0b4675dfc8412c2904bf93cd517d96510112201d32a7f258973930d830baaf"
+  },
+  "separations_201902_3.parquet": {
+   "url": "https://data.opm.gov/api/v1/files/separations/2019/02/3/download",
+   "bytes": 589287,
+   "sha256": "0bf9cab83ad6a03e4c4f37a48c3ebe1cc7b264fb1fc341f1af7bb25218829767"
+  },
+  "separations_201903_3.parquet": {
+   "url": "https://data.opm.gov/api/v1/files/separations/2019/03/3/download",
+   "bytes": 709988,
+   "sha256": "34444d6509512d72cc39b0fdbb5e4b15825cd3003b9006db7182fee90b20e12e"
+  },
+  "separations_201904_3.parquet": {
+   "url": "https://data.opm.gov/api/v1/files/separations/2019/04/3/download",
+   "bytes": 710118,
+   "sha256": "1e2bdfdc33725545d033d9db0273fac3c8b355184010adb33eda4e96a0fe5b3b"
+  },
+  "separations_201905_3.parquet": {
+   "url": "https://data.opm.gov/api/v1/files/separations/2019/05/3/download",
+   "bytes": 837535,
+   "sha256": "346085efbb7a388c87e9e1b6db1f40733aee0083d61cfc5a35aea35a7ccadcf2"
+  },
+  "separations_201906_3.parquet": {
+   "url": "https://data.opm.gov/api/v1/files/separations/2019/06/3/download",
+   "bytes": 782045,
+   "sha256": "c00c1be2aa089e3b026e2f10cadd1d53744b0102afec566d127724ab4bf162ac"
+  },
+  "separations_201907_3.parquet": {
+   "url": "https://data.opm.gov/api/v1/files/separations/2019/07/3/download",
+   "bytes": 726740,
+   "sha256": "7491df80ea93b5a928be356365daa6f56dd86e21c5d5c28773334edffcee23ed"
+  },
+  "separations_201908_3.parquet": {
+   "url": "https://data.opm.gov/api/v1/files/separations/2019/08/3/download",
+   "bytes": 1014133,
+   "sha256": "216fd41c4b14e831f2d085ab57761bd461a43e9233b075c8831ae4ff4f4b5d31"
+  },
+  "separations_201909_3.parquet": {
+   "url": "https://data.opm.gov/api/v1/files/separations/2019/09/3/download",
+   "bytes": 1029912,
+   "sha256": "f6e486beafb286e9cdc382ed4769d2cae1e0cf411ae99ee5f9edf7c6666738df"
+  },
+  "separations_201910_3.parquet": {
+   "url": "https://data.opm.gov/api/v1/files/separations/2019/10/3/download",
+   "bytes": 820737,
+   "sha256": "829837fadbbf9f24d9c1426a36d395953fe7f7b073d878aa6ce041548053e0bb"
+  },
+  "separations_201911_3.parquet": {
+   "url": "https://data.opm.gov/api/v1/files/separations/2019/11/3/download",
+   "bytes": 685824,
+   "sha256": "12b984dab2b07d526b5511ebb72587f902c299ba07dfeed4cf669d1ac9650af6"
+  },
+  "separations_201912_3.parquet": {
+   "url": "https://data.opm.gov/api/v1/files/separations/2019/12/3/download",
+   "bytes": 908752,
+   "sha256": "ace3b372f00fbb94d70cc2591857e4b498bf4820dab277e0166d1e7e2d973146"
+  },
+  "separations_202001_3.parquet": {
+   "url": "https://data.opm.gov/api/v1/files/separations/2020/01/3/download",
+   "bytes": 891977,
+   "sha256": "9206901a3d930518d1d1ef10ac047044d85caff53e6cc63ec9ffc17bedab0305"
+  },
+  "separations_202002_3.parquet": {
+   "url": "https://data.opm.gov/api/v1/files/separations/2020/02/3/download",
+   "bytes": 629645,
+   "sha256": "9eea607992e675a87310f70b698d82a0fa03822e82e6996b5d0aa2b53e102a5e"
+  },
+  "separations_202003_3.parquet": {
+   "url": "https://data.opm.gov/api/v1/files/separations/2020/03/3/download",
+   "bytes": 602276,
+   "sha256": "894aa0fdd9fd39e2b198449ce8cef668a5d71878c18a96879d9852330bf9ac62"
+  },
+  "separations_202004_3.parquet": {
+   "url": "https://data.opm.gov/api/v1/files/separations/2020/04/3/download",
+   "bytes": 599167,
+   "sha256": "1961c4258876a78ff8c0092ea094668082a00a8801068db190bf1c44004bd558"
+  },
+  "separations_202005_3.parquet": {
+   "url": "https://data.opm.gov/api/v1/files/separations/2020/05/3/download",
+   "bytes": 569305,
+   "sha256": "0b313a54bd4359b316775af2ec7c8180ed21b3b12d37522fb46f93f21d32e30b"
+  },
+  "separations_202006_3.parquet": {
+   "url": "https://data.opm.gov/api/v1/files/separations/2020/06/3/download",
+   "bytes": 719007,
+   "sha256": "5951cc39aaaef0dd60c34d0ab776a68124f3aaee6118dbd3d31adae9a21c5c54"
+  },
+  "separations_202007_3.parquet": {
+   "url": "https://data.opm.gov/api/v1/files/separations/2020/07/3/download",
+   "bytes": 705896,
+   "sha256": "bc74a3d2aa785e028438cd98a5c15d6fa0307a3c0285eefa9f7fac606d4cd614"
+  },
+  "separations_202008_3.parquet": {
+   "url": "https://data.opm.gov/api/v1/files/separations/2020/08/3/download",
+   "bytes": 850881,
+   "sha256": "274c2fd86809a84541a1f14c9a38420380f9e25b66b90fbd78398e13fc48847c"
+  },
+  "separations_202009_3.parquet": {
+   "url": "https://data.opm.gov/api/v1/files/separations/2020/09/3/download",
+   "bytes": 894047,
+   "sha256": "9bee15a5f5d197a0c00b13d477f9aa86f8637ddcc70bb9f7ded647bb71b54d68"
+  },
+  "separations_202010_3.parquet": {
+   "url": "https://data.opm.gov/api/v1/files/separations/2020/10/3/download",
+   "bytes": 884098,
+   "sha256": "06e545b72583a071c4ea6aeb3a89673d64090321466ae9bc3ea882c7a1e5d65c"
+  },
+  "separations_202011_3.parquet": {
+   "url": "https://data.opm.gov/api/v1/files/separations/2020/11/3/download",
+   "bytes": 723574,
+   "sha256": "1b358fb5d8e707e098cac9f7d5f79dc83fb6541945206db6fea7b4c91875e66f"
+  },
+  "separations_202012_3.parquet": {
+   "url": "https://data.opm.gov/api/v1/files/separations/2020/12/3/download",
+   "bytes": 981047,
+   "sha256": "6ced931b3e0ee4b3d875533b4986ea8abe108c47763b2668589b8ac37e8cdf51"
+  },
+  "separations_202101_3.parquet": {
+   "url": "https://data.opm.gov/api/v1/files/separations/2021/01/3/download",
+   "bytes": 896613,
+   "sha256": "8bd8329a2867c0fdde985469a8b712b4a4d66159fe21d2abc2e984fa129fb288"
+  },
+  "separations_202102_3.parquet": {
+   "url": "https://data.opm.gov/api/v1/files/separations/2021/02/3/download",
+   "bytes": 611132,
+   "sha256": "1c20e350773d7978548b2aacd29f7c7d99cfcb95f405f7d85a4fd095909a00b4"
+  },
+  "separations_202103_3.parquet": {
+   "url": "https://data.opm.gov/api/v1/files/separations/2021/03/3/download",
+   "bytes": 700036,
+   "sha256": "61d64795b9e57afbed7a840d44a111f6abba153dd1057df538958af946aecc64"
+  },
+  "separations_202104_3.parquet": {
+   "url": "https://data.opm.gov/api/v1/files/separations/2021/04/3/download",
+   "bytes": 745974,
+   "sha256": "95d03f3cb38adf8d7bfdccf1cc857150f8175779cce8ba4a926502e37c0902f6"
+  },
+  "separations_202105_3.parquet": {
+   "url": "https://data.opm.gov/api/v1/files/separations/2021/05/3/download",
+   "bytes": 718885,
+   "sha256": "57fdfd467c38a44781ca0b872635bc0ed61f2a20960c5b7451e0eaec94a9ed47"
+  },
+  "separations_202106_3.parquet": {
+   "url": "https://data.opm.gov/api/v1/files/separations/2021/06/3/download",
+   "bytes": 831478,
+   "sha256": "956bfcded12e1f875ad939ab3191dd4bb0a9ce480a4574032aad2ca25750cad4"
+  },
+  "separations_202107_3.parquet": {
+   "url": "https://data.opm.gov/api/v1/files/separations/2021/07/3/download",
+   "bytes": 1068528,
+   "sha256": "7bc0a857f40cb0abcade1c4d37207c01fa54e7ba431aa56b40a67ffb86427721"
+  },
+  "separations_202108_3.parquet": {
+   "url": "https://data.opm.gov/api/v1/files/separations/2021/08/3/download",
+   "bytes": 923816,
+   "sha256": "e22ae6a612f0dcebc7f33249e56430eacb30d1c4a4dab126d40545c7d48b2bb4"
+  },
+  "separations_202109_3.parquet": {
+   "url": "https://data.opm.gov/api/v1/files/separations/2021/09/3/download",
+   "bytes": 1032612,
+   "sha256": "9abe35ffb9aae28d45978164c14e3e91fb5c36e79985b6755b19965de2239558"
+  },
+  "separations_202110_3.parquet": {
+   "url": "https://data.opm.gov/api/v1/files/separations/2021/10/3/download",
+   "bytes": 1009823,
+   "sha256": "4afb88676062d3e69855ccb697a203b264bcc07ecf992ed95d38bca007da4281"
+  },
+  "separations_202111_3.parquet": {
+   "url": "https://data.opm.gov/api/v1/files/separations/2021/11/3/download",
+   "bytes": 852300,
+   "sha256": "8c8200dba3a383dade9404b70e35fc09c345b10f424288959175436a0096f6c3"
+  },
+  "separations_202112_3.parquet": {
+   "url": "https://data.opm.gov/api/v1/files/separations/2021/12/3/download",
+   "bytes": 1234870,
+   "sha256": "29eef5df666211751524b1dda782f17f4f9a475e5fc0ef35045d96395a28a891"
+  },
+  "separations_202201_3.parquet": {
+   "url": "https://data.opm.gov/api/v1/files/separations/2022/01/3/download",
+   "bytes": 874954,
+   "sha256": "f09ee4a56e976187a2d9520a48fce1496eb6a13bc3bdf2acf6825c93d3d6586f"
+  },
+  "separations_202202_3.parquet": {
+   "url": "https://data.opm.gov/api/v1/files/separations/2022/02/3/download",
+   "bytes": 685786,
+   "sha256": "1e704d3c9babd9674989f84b919a4bc06f896cf0594bea9ddf9f05c05f2de6c0"
+  },
+  "separations_202203_3.parquet": {
+   "url": "https://data.opm.gov/api/v1/files/separations/2022/03/3/download",
+   "bytes": 820978,
+   "sha256": "8e7002ca58dae7b8a596598ef8fffe92b3ba8ebb430790ae76d41649aeae95a0"
+  },
+  "separations_202204_3.parquet": {
+   "url": "https://data.opm.gov/api/v1/files/separations/2022/04/3/download",
+   "bytes": 736966,
+   "sha256": "aa693f79bf8ff36f4a43ffe6c432e046c6b463fe47cc6dc2a04f04bcec07578a"
+  },
+  "separations_202205_3.parquet": {
+   "url": "https://data.opm.gov/api/v1/files/separations/2022/05/3/download",
+   "bytes": 635961,
+   "sha256": "be66c67e40aa84a7ab4652ba8c2fda56fb76cde7a13e2beca10b852b5434b3fa"
+  },
+  "separations_202206_3.parquet": {
+   "url": "https://data.opm.gov/api/v1/files/separations/2022/06/3/download",
+   "bytes": 955283,
+   "sha256": "e39ffd5cc2f31733f537722621844f2009c56f05a56fc6613f83b8e117fb50e9"
+  },
+  "separations_202207_3.parquet": {
+   "url": "https://data.opm.gov/api/v1/files/separations/2022/07/3/download",
+   "bytes": 1294281,
+   "sha256": "5c23fe17455a5e697782fb4b0e86e283920cadaae6fc65f06167b0671b13a37c"
+  },
+  "separations_202208_3.parquet": {
+   "url": "https://data.opm.gov/api/v1/files/separations/2022/08/3/download",
+   "bytes": 873275,
+   "sha256": "28aad070addaa281ecbfbf6050fb665c41344666beaf704ec4a4b05cbad72296"
+  },
+  "separations_202209_3.parquet": {
+   "url": "https://data.opm.gov/api/v1/files/separations/2022/09/3/download",
+   "bytes": 710502,
+   "sha256": "1147e7e357557d2d72ff9c71d888078959f3a971dacacd6f03eacd6963750874"
+  },
+  "separations_202210_3.parquet": {
+   "url": "https://data.opm.gov/api/v1/files/separations/2022/10/3/download",
+   "bytes": 1290760,
+   "sha256": "b3f23e38f248d8a296e5ec8a401bdccf0a28487763d8b7eb154862ba9265df87"
+  },
+  "separations_202211_3.parquet": {
+   "url": "https://data.opm.gov/api/v1/files/separations/2022/11/3/download",
+   "bytes": 726548,
+   "sha256": "e08fae2e70138f84fb90b44a77d4dbb62d7016456ec7e712046d34deb1691f25"
+  },
+  "separations_202212_3.parquet": {
+   "url": "https://data.opm.gov/api/v1/files/separations/2022/12/3/download",
+   "bytes": 1033815,
+   "sha256": "8e79ac60d584ebcecf722da557b8d4605c41c5483cbd29e205b6b176343a449a"
+  },
+  "separations_202301_3.parquet": {
+   "url": "https://data.opm.gov/api/v1/files/separations/2023/01/3/download",
+   "bytes": 806787,
+   "sha256": "406762fe7dbff1194ba8a86787c6c0e2f59aafa33234bf012b00a56fad01a49f"
+  },
+  "separations_202302_3.parquet": {
+   "url": "https://data.opm.gov/api/v1/files/separations/2023/02/3/download",
+   "bytes": 601004,
+   "sha256": "384ead7cf4b76e42586d7ccb07ad5f34725affaa742e29e972b3d3b986744d2e"
+  },
+  "separations_202303_3.parquet": {
+   "url": "https://data.opm.gov/api/v1/files/separations/2023/03/3/download",
+   "bytes": 699161,
+   "sha256": "1f092f502afc46a650807b07fc2d1805823fa8d0267bdcfbb7f69f9dbf2e4394"
+  },
+  "separations_202304_3.parquet": {
+   "url": "https://data.opm.gov/api/v1/files/separations/2023/04/3/download",
+   "bytes": 677695,
+   "sha256": "b967e58b08b1757239bbbb80612bd275ef74d8687d273c11072e9642ea396192"
+  },
+  "separations_202305_3.parquet": {
+   "url": "https://data.opm.gov/api/v1/files/separations/2023/05/3/download",
+   "bytes": 711677,
+   "sha256": "c0089c670dfe8c48f0e72a911575656e9cface49a074b3c3e9ec92ef8486df9b"
+  },
+  "separations_202306_3.parquet": {
+   "url": "https://data.opm.gov/api/v1/files/separations/2023/06/3/download",
+   "bytes": 849832,
+   "sha256": "08dc943e192f173bb82104b6933e40d4653d0ebee26c0d88fe5a0d9077766ba1"
+  },
+  "separations_202307_3.parquet": {
+   "url": "https://data.opm.gov/api/v1/files/separations/2023/07/3/download",
+   "bytes": 821018,
+   "sha256": "e4a69a722c5de8e80cff27661b4780279f05d97a5823b230f55492793b0bedd4"
+  },
+  "separations_202308_3.parquet": {
+   "url": "https://data.opm.gov/api/v1/files/separations/2023/08/3/download",
+   "bytes": 844096,
+   "sha256": "8958a50542e380aaa2107c6bd2c201923bedfc933f50920e8d51ebe841d48863"
+  },
+  "separations_202309_3.parquet": {
+   "url": "https://data.opm.gov/api/v1/files/separations/2023/09/3/download",
+   "bytes": 854331,
+   "sha256": "ffe283026a6aa0b13d8197eff56fe25578a3b658775135511f7105250edd1bc5"
+  },
+  "separations_202310_3.parquet": {
+   "url": "https://data.opm.gov/api/v1/files/separations/2023/10/3/download",
+   "bytes": 838042,
+   "sha256": "fb3a97f277d7be6cb77bacd434bb10120038981a9b184cca0a21d7ba5c03641a"
+  },
+  "separations_202311_3.parquet": {
+   "url": "https://data.opm.gov/api/v1/files/separations/2023/11/3/download",
+   "bytes": 665449,
+   "sha256": "92d09da53c17166abc797f29a01c11451d4e1ec0a9d040e4b5f68138fe29fa9e"
+  },
+  "separations_202312_3.parquet": {
+   "url": "https://data.opm.gov/api/v1/files/separations/2023/12/3/download",
+   "bytes": 994039,
+   "sha256": "1b0e4c5a23a59baa4da480e0d46c48b7921e68580aee16c4cbed2af1e864fde1"
+  },
+  "separations_202401_3.parquet": {
+   "url": "https://data.opm.gov/api/v1/files/separations/2024/01/3/download",
+   "bytes": 768862,
+   "sha256": "3253c2033b7b69deea5c71e71a0e162ff3eb202c29ceb43e05f0283caa14d614"
+  },
+  "separations_202402_3.parquet": {
+   "url": "https://data.opm.gov/api/v1/files/separations/2024/02/3/download",
+   "bytes": 578279,
+   "sha256": "6b1a066f1d8470a07648c8e5f695aa24544e7e761d820906931ab28035b5d51a"
+  },
+  "separations_202403_3.parquet": {
+   "url": "https://data.opm.gov/api/v1/files/separations/2024/03/3/download",
+   "bytes": 623926,
+   "sha256": "6436c7bb5db45029ff7e5c25be932c3dac829b5ee980bcb6c41bb5fa9d6d5f9d"
+  },
+  "separations_202404_3.parquet": {
+   "url": "https://data.opm.gov/api/v1/files/separations/2024/04/3/download",
+   "bytes": 733106,
+   "sha256": "7a62967d55934d53c16b0d968c658495600f4b4831a30caa8a0ef408d9e255a3"
+  },
+  "separations_202405_3.parquet": {
+   "url": "https://data.opm.gov/api/v1/files/separations/2024/05/3/download",
+   "bytes": 744948,
+   "sha256": "15a4685a21be0f2a9425a9c8e4b49c1ce52eca121fa9f548060ebf52399beb07"
+  },
+  "separations_202406_3.parquet": {
+   "url": "https://data.opm.gov/api/v1/files/separations/2024/06/3/download",
+   "bytes": 850213,
+   "sha256": "40a101b95c0a7ac854a6532b6a171e2b4898da874cb4b0db4f77c09fcb1deb13"
+  },
+  "separations_202407_3.parquet": {
+   "url": "https://data.opm.gov/api/v1/files/separations/2024/07/3/download",
+   "bytes": 727445,
+   "sha256": "f7e7519908869394f472f6e25e8e6648f8d9122d9fc66373d30cd5d3be93c6bf"
+  },
+  "separations_202408_3.parquet": {
+   "url": "https://data.opm.gov/api/v1/files/separations/2024/08/3/download",
+   "bytes": 838347,
+   "sha256": "c39cd1c4ebb7d41a2e7d8d6a9cc10a71b2c00f5f3fac7460cc3d79260771e59f"
+  },
+  "separations_202409_3.parquet": {
+   "url": "https://data.opm.gov/api/v1/files/separations/2024/09/3/download",
+   "bytes": 803889,
+   "sha256": "5350c90492bd635c1361720478974bd8322efc222cf9f70cf801cf69b1e74178"
+  },
+  "separations_202410_3.parquet": {
+   "url": "https://data.opm.gov/api/v1/files/separations/2024/10/3/download",
+   "bytes": 745743,
+   "sha256": "eebe09d90cd30fda3342202a7d3f8582ca3aa2409f6242265c25e7d4190e9b16"
+  },
+  "separations_202411_3.parquet": {
+   "url": "https://data.opm.gov/api/v1/files/separations/2024/11/3/download",
+   "bytes": 738528,
+   "sha256": "6c65a7b45491a0a23b4ee21f1a04f73770f32042c0626c2b692cc62a09ce47ea"
+  },
+  "separations_202412_3.parquet": {
+   "url": "https://data.opm.gov/api/v1/files/separations/2024/12/3/download",
+   "bytes": 941461,
+   "sha256": "978af3c1455d802caf44f63642f5ff9162a9a46fdc258ed6eef051ec864f750c"
+  },
+  "separations_202501_3.parquet": {
+   "url": "https://data.opm.gov/api/v1/files/separations/2025/01/3/download",
+   "bytes": 900357,
+   "sha256": "a7810f9d5336b57a6902e9437d1d0b49db67328ad26e30bb991c2acbf63574bf"
+  },
+  "separations_202502_4.parquet": {
+   "url": "https://data.opm.gov/api/v1/files/separations/2025/02/4/download",
+   "bytes": 650689,
+   "sha256": "1472fcba54c042b90f5cfef5d75d726cb200841c9ca92875c11c0529d864079b"
+  },
+  "separations_202503_4.parquet": {
+   "url": "https://data.opm.gov/api/v1/files/separations/2025/03/4/download",
+   "bytes": 915404,
+   "sha256": "7857e03ffb42deb35426e1506ff2647282d109d3ed704b1b0f442063d861c8ab"
+  },
+  "separations_202504_4.parquet": {
+   "url": "https://data.opm.gov/api/v1/files/separations/2025/04/4/download",
+   "bytes": 982823,
+   "sha256": "282cbe93f78ed10e619b027653136a6668ffd1cc0aaaa3edaf36caee33720326"
+  },
+  "separations_202505_4.parquet": {
+   "url": "https://data.opm.gov/api/v1/files/separations/2025/05/4/download",
+   "bytes": 1079530,
+   "sha256": "5aa3bed1d9dc641c9d840fe481fbbba6a50339023c385eda95431595ab50aa46"
+  },
+  "separations_202506_4.parquet": {
+   "url": "https://data.opm.gov/api/v1/files/separations/2025/06/4/download",
+   "bytes": 806618,
+   "sha256": "dc92d00be8cded74eb21cb760a32d997b3ac9a43ebcc8a9a06d48c98c942d001"
+  },
+  "separations_202507_4.parquet": {
+   "url": "https://data.opm.gov/api/v1/files/separations/2025/07/4/download",
+   "bytes": 906221,
+   "sha256": "79f26a9cca51336d08c316965e2efbb9962b528fcfdb5b646d46ee7cdd84a87a"
+  },
+  "separations_202508_4.parquet": {
+   "url": "https://data.opm.gov/api/v1/files/separations/2025/08/4/download",
+   "bytes": 741422,
+   "sha256": "b04da74feb118f2860eb7fd00e9a05b722debd4eb4f68b351a07f189b4ad2b90"
+  },
+  "separations_202509_4.parquet": {
+   "url": "https://data.opm.gov/api/v1/files/separations/2025/09/4/download",
+   "bytes": 4190224,
+   "sha256": "0183e1cd3a1111c6542c855f5b6aa041e817f057733fe436d9671cf4c16f0337"
+  },
+  "separations_202510_4.parquet": {
+   "url": "https://data.opm.gov/api/v1/files/separations/2025/10/4/download",
+   "bytes": 531743,
+   "sha256": "40016f0805c7707bcdff968002283129b8d97222deddf108d1909eeb1e615cac"
+  },
+  "separations_202511_4.parquet": {
+   "url": "https://data.opm.gov/api/v1/files/separations/2025/11/4/download",
+   "bytes": 785490,
+   "sha256": "5b09d598e8cf16f84496e6a55607a6cdbb2050c5ab6338a7a37a0cc854afdb54"
+  },
+  "separations_202512_3.parquet": {
+   "url": "https://data.opm.gov/api/v1/files/separations/2025/12/3/download",
+   "bytes": 1165344,
+   "sha256": "c9920a2569493b617806817328d7e3501491411cb19c978343062d38d9038609"
+  }
+ }
+}
