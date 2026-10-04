@@ -3,7 +3,7 @@
     ./venv/bin/python download.py   -> data/*  and results/pull.json
 
 Sources, all login-free:
-  * OPM Federal Workforce Data (FWD, https://data.opm.gov), EHRI "Dynamics" (separations, every month 2016-2025) and "Status"
+  * OPM Federal Workforce Data (FWD, https://data.opm.gov), EHRI "Dynamics" (separations, every month 2016-2026 so late-filed 2025 actions are caught) and "Status"
     (employment snapshot on 31 December 2015..2025). Open API https://data.opm.gov/api/v1/files, "No authentication required".
     The files are record-level parquet WITHOUT personally identifying information (OPM redacts sensitive fields); this project only
     aggregates them and publishes no record. OPM is a US federal agency: its data are US government works (no copyright, 17 USC 105)
@@ -51,7 +51,7 @@ def main():
     jobs = {}
     sep = current("separations")
     for name, (y, m, v) in sep.items():
-        if "2016" <= y <= "2025":
+        if "2016" <= y <= "2026":
             jobs[f"{name}.parquet"] = f"{API}/separations/{y}/{m}/{v}/download"
     emp = current("employment")
     for name, (y, m, v) in emp.items():
